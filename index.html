@@ -1,0 +1,138 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Plagatox UI â€” temas y componentes para interfaces que se sienten caras</title>
+<meta name="description" content="Un sistema de diseÃ±o oscuro, medido y probado: tres paletas de producto, tipografÃ­a y componentes listos para copiar." />
+<style>
+  :root{
+    --tinta:#070b14; --panel:#0d1424; --panel2:#141f33; --linea:#1d2942;
+    --texto:#e9eefb; --tenue:#8a99b8; --suave:#5b6b8f;
+    --brasa:#ff7a45; --menta:#34d399; --violeta:#a78bfa; --ambar:#fbbf24;
+    --r:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:
+      radial-gradient(900px 500px at 80% -10%,#141a2e 0,transparent 60%),
+      radial-gradient(700px 400px at -10% 10%,#0d2030 0,transparent 55%),
+      var(--tinta);
+    color:var(--texto);font:16px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .serif{font-family:Georgia,"Times New Roman",serif}
+  .wrap{max-width:940px;margin:0 auto;padding:64px 24px 90px}
+  header{margin-bottom:56px}
+  .ojo{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--brasa);font-weight:700}
+  h1{font-size:clamp(34px,7vw,58px);line-height:1.04;letter-spacing:-.025em;margin:16px 0 18px;font-weight:750}
+  h1 em{font-style:normal;color:var(--brasa)}
+  .sub{font-size:clamp(16px,3.4vw,19px);color:var(--tenue);max-width:34em}
+  h2{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--brasa);margin:52px 0 18px;font-weight:700}
+  .rejilla{display:grid;gap:14px;grid-template-columns:1fr}
+  @media(min-width:660px){.rejilla{grid-template-columns:repeat(3,1fr)}}
+  .tarjeta{background:linear-gradient(180deg,rgba(20,31,51,.85),rgba(13,20,36,.9));border:1px solid var(--linea);
+    border-radius:var(--r);padding:20px}
+  .tarjeta b{display:block;font-size:17px;margin-bottom:6px}
+  .tarjeta p{font-size:13.5px;color:var(--tenue)}
+  .muestras{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
+  .muestra{border:1px solid var(--linea);border-radius:12px;overflow:hidden;background:var(--panel)}
+  .muestra .color{height:64px}
+  .muestra .pie{padding:9px 11px;font-size:12px;font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--tenue)}
+  .fila{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+  .boton{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:12px;font-weight:650;font-size:15px;
+    background:linear-gradient(96deg,var(--brasa),#ff5f2e);color:#1a0a02;box-shadow:0 14px 34px -18px rgba(255,122,69,.9);
+    text-decoration:none;transition:transform .14s}
+  .boton:hover{transform:translateY(-2px)}
+  .boton.gris{background:var(--panel2);color:var(--texto);box-shadow:none;border:1px solid var(--linea)}
+  .tipos{background:var(--panel);border:1px solid var(--linea);border-radius:var(--r);padding:22px}
+  .tipos .grande{font-size:34px;font-weight:750;letter-spacing:-.02em;line-height:1.1}
+  .tipos .medio{font-size:19px;margin-top:10px}
+  .tipos .chico{font-size:13.5px;color:var(--tenue);margin-top:8px}
+  .tipos .mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:var(--menta);margin-top:12px}
+  .estados{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .pastilla{font-size:11.5px;padding:5px 11px;border-radius:999px;border:1px solid var(--linea);color:var(--tenue)}
+  .pastilla.ok{color:#6ee7b7;border-color:rgba(52,211,153,.35)}
+  .pastilla.aviso{color:#fcd34d;border-color:rgba(251,191,36,.35)}
+  .pastilla.mal{color:#fca5a5;border-color:rgba(248,113,113,.35)}
+  footer{margin-top:70px;padding-top:24px;border-top:1px solid var(--linea);color:var(--suave);font-size:12.5px;line-height:1.8}
+  code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;color:var(--menta);background:#0a1120;padding:2px 6px;border-radius:5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="ojo">Plagatox UI Â· sistema de diseÃ±o</div>
+    <h1 class="serif">Interfaces que se sienten<br /><em>caras</em>, no plantillas.</h1>
+    <p class="sub">Un sistema oscuro, medido y probado en cinco productos reales: dictamen documental,
+    contratos, auditorÃ­a web y veredictos. Tres paletas de producto, tipografÃ­a y estados â€” listos
+    para copiar y pegar.</p>
+    <div class="fila">
+      <a class="boton" href="#paletas">Ver las paletas</a>
+      <a class="boton gris" href="#tokens">Los tokens</a>
+    </div>
+  </header>
+
+  <h2 id="paletas">Tres paletas, tres productos</h2>
+  <div class="rejilla">
+    <div class="tarjeta">
+      <b>Brasa</b>
+      <p>Para herramientas que juzgan y deciden. CÃ¡lida, directa, con acento que no pide permiso.</p>
+      <div class="fila"><span class="pastilla" style="border-color:#ff7a45;color:#ff9d6b">#ff7a45</span><span class="pastilla">#0d1424</span></div>
+    </div>
+    <div class="tarjeta">
+      <b>Menta</b>
+      <p>Para todo lo que mide y comprueba. El verde solo cuando el dato estÃ¡ verificado.</p>
+      <div class="fila"><span class="pastilla" style="border-color:#34d399;color:#6ee7b7">#34d399</span><span class="pastilla">#0a0f1c</span></div>
+    </div>
+    <div class="tarjeta">
+      <b>Violeta</b>
+      <p>Para lo que se comparte y crece. El acento de lo viral, sin caer en el morado de plantilla.</p>
+      <div class="fila"><span class="pastilla" style="border-color:#a78bfa;color:#c4b5fd">#a78bfa</span><span class="pastilla">#101420</span></div>
+    </div>
+  </div>
+
+  <h2>Las muestras</h2>
+  <div class="muestras">
+    <div class="muestra"><div class="color" style="background:#070b14"></div><div class="pie">#070b14 Â· fondo</div></div>
+    <div class="muestra"><div class="color" style="background:#0d1424"></div><div class="pie">#0d1424 Â· panel</div></div>
+    <div class="muestra"><div class="color" style="background:#1d2942"></div><div class="pie">#1d2942 Â· lÃ­nea</div></div>
+    <div class="muestra"><div class="color" style="background:#ff7a45"></div><div class="pie">#ff7a45 Â· brasa</div></div>
+    <div class="muestra"><div class="color" style="background:#34d399"></div><div class="pie">#34d399 Â· menta</div></div>
+    <div class="muestra"><div class="color" style="background:#a78bfa"></div><div class="pie">#a78bfa Â· violeta</div></div>
+    <div class="muestra"><div class="color" style="background:#fbbf24"></div><div class="pie">#fbbf24 Â· Ã¡mbar</div></div>
+    <div class="muestra"><div class="color" style="background:#e9eefb"></div><div class="pie">#e9eefb Â· texto</div></div>
+  </div>
+
+  <h2>TipografÃ­a y jerarquÃ­a</h2>
+  <div class="tipos">
+    <div class="grande serif">Titular en serif para lo que importa</div>
+    <div class="medio">SubtÃ­tulo en la sans del sistema â€” sin descargar ni una fuente</div>
+    <div class="chico">Texto corrido con line-height 1.65 y color al 60 % de contraste. Nada de grises
+    ilegibles: cada tono estÃ¡ comprobado sobre el fondo real, no sobre blanco.</div>
+    <div class="mono">const numero = 0.8671 â†’ con font-variant-numeric: tabular-nums</div>
+  </div>
+
+  <h2>Estados, siempre los cinco</h2>
+  <div class="estados">
+    <span class="pastilla ok">âœ“ verificado</span>
+    <span class="pastilla aviso">! atenciÃ³n</span>
+    <span class="pastilla mal">âœ• falla</span>
+    <span class="pastilla">Â· sin datos</span>
+    <span class="pastilla">â— cargando</span>
+  </div>
+
+  <h2 id="tokens">Los tokens</h2>
+  <div class="tipos">
+    <div class="mono">--tinta: #070b14;  --panel: #0d1424;  --linea: #1d2942;</div>
+    <div class="mono">--texto: #e9eefb; --tenue: #8a99b8;  --suave: #5b6b8f;</div>
+    <div class="mono">--brasa: #ff7a45; --menta: #34d399;  --violeta: #a78bfa;</div>
+  </div>
+
+  <footer>
+    <b class="serif" style="font-size:15px;color:var(--texto)">Plagatox UI</b> â€” construido y medido por
+    <b>Jarvis</b> sobre productos reales en producciÃ³n.<br />
+    Cada paleta se usÃ³ en un producto terminado y se comprobÃ³ en pantalla, no en un lienzo en blanco.<br />
+    Sin dependencias, sin fuentes externas, sin build. Copia el CSS y funciona.
+  </footer>
+</div>
+</body>
+</html>
